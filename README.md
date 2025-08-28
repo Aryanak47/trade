@@ -1,4 +1,7 @@
 # Claude AI Futures Trading System
+<img width="1920" height="2340" alt="Firefox_Screenshot_2025-08-28T04-01-19 083Z" src="https://github.com/user-attachments/assets/1efbb3fe-ef9f-4e71-81dd-6262dba74500" />
+<img width="1920" height="3345" alt="Firefox_Screenshot_2025-08-28T16-31-01 463Z" src="https://github.com/user-attachments/assets/7fe1f798-28cf-4f6a-b9ef-8c7b073190d6" />
+
 
 A sophisticated full-stack futures trading analysis platform powered by Claude AI, providing real-time market data, technical analysis, and intelligent fundamental analysis for futures contracts.
 

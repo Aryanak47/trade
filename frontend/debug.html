@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug API Connection</title>
+</head>
+<body>
+    <h1>Debug API Connection</h1>
+    <button onclick="testAPI()">Test API</button>
+    <div id="result"></div>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById('result');
+            result.innerHTML = 'Testing...';
+            
+            try {
+                // Test quotes
+                const quotesResponse = await fetch('http://localhost:8000/api/v1/market/quotes');
+                const quotesData = await quotesResponse.json();
+                
+                // Test contracts
+                const contractsResponse = await fetch('http://localhost:8000/api/v1/market/contracts');
+                const contractsData = await contractsResponse.json();
+                
+                result.innerHTML = `
+                    <h2>API Test Results:</h2>
+                    <h3>Quotes (${quotesResponse.status}):</h3>
+                    <pre>${JSON.stringify(quotesData, null, 2)}</pre>
+                    
+                    <h3>Contracts (${contractsResponse.status}):</h3>
+                    <pre>${JSON.stringify(contractsData, null, 2)}</pre>
+                `;
+            } catch (error) {
+                result.innerHTML = `<p style="color: red">Error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
